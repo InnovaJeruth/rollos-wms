@@ -1,0 +1,165 @@
+{
+  "schema": "ejecutable_v1",
+  "id": "721e5daf-2107-4310-ab82-95b3aac619ff",
+  "operario": "Manuel",
+  "fecha": "2026-12-04",
+  "hora_inicio": "17:15:26",
+  "hora_fin": "18:29:58",
+  "total": 14,
+  "movimientos": [
+    {
+      "accion": "regularizacion",
+      "lote": "F006158376",
+      "producto": "1000015230002",
+      "bin_origen": "A001-04B-04-02",
+      "bin_destino": "004002004",
+      "cantidad": 28,
+      "unidad": "M",
+      "batch_id": "zvb66x",
+      "timestamp": "2026-12-04T17:18:18"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "F006158386",
+      "producto": "1000015230002",
+      "bin_origen": "A001-04B-04-02",
+      "bin_destino": "004002004",
+      "cantidad": 30,
+      "unidad": "M",
+      "batch_id": "zvb66x",
+      "timestamp": "2026-12-04T17:18:18"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "F006158387",
+      "producto": "1000015230002",
+      "bin_origen": "A001-04B-04-02",
+      "bin_destino": "004002004",
+      "cantidad": 20,
+      "unidad": "M",
+      "batch_id": "zvb66x",
+      "timestamp": "2026-12-04T17:18:18"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "F006158405",
+      "producto": "1000015230002",
+      "bin_origen": "A001-04B-04-02",
+      "bin_destino": "004002004",
+      "cantidad": 31,
+      "unidad": "M",
+      "batch_id": "zvb66x",
+      "timestamp": "2026-12-04T17:18:18"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "F006158399",
+      "producto": "1000015230002",
+      "bin_origen": "A001-04B-04-02",
+      "bin_destino": "004002004",
+      "cantidad": 31,
+      "unidad": "M",
+      "batch_id": "zvb66x",
+      "timestamp": "2026-12-04T17:18:18"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "F006158370",
+      "producto": "1000015230002",
+      "bin_origen": "A001-04B-04-02",
+      "bin_destino": "004002004",
+      "cantidad": 27,
+      "unidad": "M",
+      "batch_id": "zvb66x",
+      "timestamp": "2026-12-04T17:18:18"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "F006158422",
+      "producto": "1000015230002",
+      "bin_origen": "A001-04B-04-02",
+      "bin_destino": "004002004",
+      "cantidad": 27,
+      "unidad": "M",
+      "batch_id": "zvb66x",
+      "timestamp": "2026-12-04T17:18:18"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "F006158368",
+      "producto": "1000015230002",
+      "bin_origen": "A001-04B-04-02",
+      "bin_destino": "004002004",
+      "cantidad": 24,
+      "unidad": "M",
+      "batch_id": "zvb66x",
+      "timestamp": "2026-12-04T17:18:18"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "F006158369",
+      "producto": "1000015230002",
+      "bin_origen": "A001-04B-04-02",
+      "bin_destino": "004002004",
+      "cantidad": 29,
+      "unidad": "M",
+      "batch_id": "zvb66x",
+      "timestamp": "2026-12-04T17:18:18"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "F006158421",
+      "producto": "1000015230002",
+      "bin_origen": "A001-04B-04-02",
+      "bin_destino": "004002004",
+      "cantidad": 24,
+      "unidad": "M",
+      "batch_id": "zvb66x",
+      "timestamp": "2026-12-04T17:18:18"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "F006158367",
+      "producto": "1000015230002",
+      "bin_origen": "A001-04B-04-02",
+      "bin_destino": "004002004",
+      "cantidad": 20,
+      "unidad": "M",
+      "batch_id": "zvb66x",
+      "timestamp": "2026-12-04T17:18:18"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "F006158365",
+      "producto": "1000015230002",
+      "bin_origen": "A001-04B-04-02",
+      "bin_destino": "004002004",
+      "cantidad": 21,
+      "unidad": "M",
+      "batch_id": "zvb66x",
+      "timestamp": "2026-12-04T17:18:18"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "F006158410",
+      "producto": "1000015230002",
+      "bin_origen": "A001-04B-04-02",
+      "bin_destino": "004002004",
+      "cantidad": 26,
+      "unidad": "M",
+      "batch_id": "zvb66x",
+      "timestamp": "2026-12-04T17:18:18"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "F006158366",
+      "producto": "1000015230002",
+      "bin_origen": "A001-04B-04-02",
+      "bin_destino": "004002004",
+      "cantidad": 25,
+      "unidad": "M",
+      "batch_id": "zvb66x",
+      "timestamp": "2026-12-04T17:18:18"
+    }
+  ]
+}
