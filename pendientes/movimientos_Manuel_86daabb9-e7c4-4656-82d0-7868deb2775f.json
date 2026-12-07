@@ -1,0 +1,253 @@
+{
+  "schema": "ejecutable_v1",
+  "id": "86daabb9-e7c4-4656-82d0-7868deb2775f",
+  "operario": "Manuel",
+  "fecha": "2026-12-07",
+  "hora_inicio": "11:18:57",
+  "hora_fin": "11:20:32",
+  "total": 22,
+  "movimientos": [
+    {
+      "accion": "regularizacion",
+      "lote": "C76219276",
+      "producto": "1000015181025",
+      "bin_origen": "A001-10A-08-02",
+      "bin_destino": "10A002008",
+      "cantidad": 50,
+      "unidad": "M",
+      "batch_id": "xx02jv",
+      "timestamp": "2026-12-07T11:20:14"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "C13937170",
+      "producto": "1000015181025",
+      "bin_origen": "A001-10A-08-02",
+      "bin_destino": "10A002008",
+      "cantidad": 51,
+      "unidad": "M",
+      "batch_id": "xx02jv",
+      "timestamp": "2026-12-07T11:20:14"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "C76219274",
+      "producto": "1000015181025",
+      "bin_origen": "A001-10A-08-02",
+      "bin_destino": "10A002008",
+      "cantidad": 50,
+      "unidad": "M",
+      "batch_id": "xx02jv",
+      "timestamp": "2026-12-07T11:20:14"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "C13937220",
+      "producto": "1000015181025",
+      "bin_origen": "A001-10A-08-02",
+      "bin_destino": "10A002008",
+      "cantidad": 53,
+      "unidad": "M",
+      "batch_id": "xx02jv",
+      "timestamp": "2026-12-07T11:20:14"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "C13938242",
+      "producto": "1000015181025",
+      "bin_origen": "A001-10A-08-02",
+      "bin_destino": "10A002008",
+      "cantidad": 52,
+      "unidad": "M",
+      "batch_id": "xx02jv",
+      "timestamp": "2026-12-07T11:20:14"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "C76220179",
+      "producto": "1000015181025",
+      "bin_origen": "A001-10A-08-02",
+      "bin_destino": "10A002008",
+      "cantidad": 51,
+      "unidad": "M",
+      "batch_id": "xx02jv",
+      "timestamp": "2026-12-07T11:20:14"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "C13938233",
+      "producto": "1000015181025",
+      "bin_origen": "A001-10A-08-02",
+      "bin_destino": "10A002008",
+      "cantidad": 54,
+      "unidad": "M",
+      "batch_id": "xx02jv",
+      "timestamp": "2026-12-07T11:20:14"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "C13937223",
+      "producto": "1000015181025",
+      "bin_origen": "A001-10A-08-02",
+      "bin_destino": "10A002008",
+      "cantidad": 56,
+      "unidad": "M",
+      "batch_id": "xx02jv",
+      "timestamp": "2026-12-07T11:20:14"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "C76217249",
+      "producto": "1000015181025",
+      "bin_origen": "A001-10A-08-02",
+      "bin_destino": "10A002008",
+      "cantidad": 48,
+      "unidad": "M",
+      "batch_id": "xx02jv",
+      "timestamp": "2026-12-07T11:20:14"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "C13937217",
+      "producto": "1000015181025",
+      "bin_origen": "A001-10A-08-02",
+      "bin_destino": "10A002008",
+      "cantidad": 50,
+      "unidad": "M",
+      "batch_id": "xx02jv",
+      "timestamp": "2026-12-07T11:20:14"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "C13937222",
+      "producto": "1000015181025",
+      "bin_origen": "A001-10A-08-02",
+      "bin_destino": "10A002008",
+      "cantidad": 50,
+      "unidad": "M",
+      "batch_id": "xx02jv",
+      "timestamp": "2026-12-07T11:20:14"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "C8957171",
+      "producto": "1000015181025",
+      "bin_origen": "A001-10A-08-02",
+      "bin_destino": "10A002008",
+      "cantidad": 48,
+      "unidad": "M",
+      "batch_id": "xx02jv",
+      "timestamp": "2026-12-07T11:20:14"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "C13938228",
+      "producto": "1000015181025",
+      "bin_origen": "A001-10B-08-02",
+      "bin_destino": "10A002008",
+      "cantidad": 50,
+      "unidad": "M",
+      "batch_id": "xx02jv",
+      "timestamp": "2026-12-07T11:20:14"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "C13937221",
+      "producto": "1000015181025",
+      "bin_origen": "A001-10B-08-02",
+      "bin_destino": "10A002008",
+      "cantidad": 56,
+      "unidad": "M",
+      "batch_id": "xx02jv",
+      "timestamp": "2026-12-07T11:20:14"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "C13938230",
+      "producto": "1000015181025",
+      "bin_origen": "A001-10B-08-02",
+      "bin_destino": "10A002008",
+      "cantidad": 50,
+      "unidad": "M",
+      "batch_id": "xx02jv",
+      "timestamp": "2026-12-07T11:20:14"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "C13937219",
+      "producto": "1000015181025",
+      "bin_origen": "A001-10B-08-02",
+      "bin_destino": "10A002008",
+      "cantidad": 54,
+      "unidad": "M",
+      "batch_id": "xx02jv",
+      "timestamp": "2026-12-07T11:20:14"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "C13938241",
+      "producto": "1000015181025",
+      "bin_origen": "A001-10B-08-02",
+      "bin_destino": "10A002008",
+      "cantidad": 50,
+      "unidad": "M",
+      "batch_id": "xx02jv",
+      "timestamp": "2026-12-07T11:20:14"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "C76220254",
+      "producto": "1000015181025",
+      "bin_origen": "A001-10B-08-02",
+      "bin_destino": "10A002008",
+      "cantidad": 54,
+      "unidad": "M",
+      "batch_id": "xx02jv",
+      "timestamp": "2026-12-07T11:20:14"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "C13938240",
+      "producto": "1000015181025",
+      "bin_origen": "A001-10B-08-02",
+      "bin_destino": "10A002008",
+      "cantidad": 52,
+      "unidad": "M",
+      "batch_id": "xx02jv",
+      "timestamp": "2026-12-07T11:20:14"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "C13938232",
+      "producto": "1000015181025",
+      "bin_origen": "A001-10B-08-02",
+      "bin_destino": "10A002008",
+      "cantidad": 50,
+      "unidad": "M",
+      "batch_id": "xx02jv",
+      "timestamp": "2026-12-07T11:20:14"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "C13938235",
+      "producto": "1000015181025",
+      "bin_origen": "A001-10B-08-02",
+      "bin_destino": "10A002008",
+      "cantidad": 52,
+      "unidad": "M",
+      "batch_id": "xx02jv",
+      "timestamp": "2026-12-07T11:20:14"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "C13938227",
+      "producto": "1000015181025",
+      "bin_origen": "A001-10B-08-02",
+      "bin_destino": "10A002008",
+      "cantidad": 56,
+      "unidad": "M",
+      "batch_id": "xx02jv",
+      "timestamp": "2026-12-07T11:20:14"
+    }
+  ]
+}
