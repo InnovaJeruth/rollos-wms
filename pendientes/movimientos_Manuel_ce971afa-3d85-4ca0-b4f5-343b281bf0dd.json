@@ -1,0 +1,88 @@
+{
+  "schema": "ejecutable_v1",
+  "id": "ce971afa-3d85-4ca0-b4f5-343b281bf0dd",
+  "operario": "Manuel",
+  "fecha": "2026-12-07",
+  "hora_inicio": "11:21:09",
+  "hora_fin": "09:48:54",
+  "total": 7,
+  "movimientos": [
+    {
+      "accion": "regularizacion",
+      "lote": "B11215063",
+      "producto": "1000015185009",
+      "bin_origen": "A001-10A-05-02",
+      "bin_destino": "10A001004",
+      "cantidad": 49,
+      "unidad": "M",
+      "batch_id": "7xy42l",
+      "timestamp": "2026-12-11T09:48:25"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "0000017635",
+      "producto": "1000015181029",
+      "bin_origen": "CORTE",
+      "bin_destino": "10A001004",
+      "cantidad": 34800,
+      "unidad": "M",
+      "batch_id": "7xy42l",
+      "timestamp": "2026-12-11T09:48:25"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "6906067",
+      "producto": "1000015185009",
+      "bin_origen": "A003-11A-05-03",
+      "bin_destino": "10A001004",
+      "cantidad": 55,
+      "unidad": "M",
+      "batch_id": "7xy42l",
+      "timestamp": "2026-12-11T09:48:25"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "H11780225",
+      "producto": "1000015185007",
+      "bin_origen": "A001-10A-05-02",
+      "bin_destino": "10A001004",
+      "cantidad": 50,
+      "unidad": "M",
+      "batch_id": "7xy42l",
+      "timestamp": "2026-12-11T09:48:25"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "J001537218",
+      "producto": "1000015181003",
+      "bin_origen": "A001-10A-02-01",
+      "bin_destino": "10A001004",
+      "cantidad": 40,
+      "unidad": "M",
+      "batch_id": "7xy42l",
+      "timestamp": "2026-12-11T09:48:25"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "H202224",
+      "producto": "1000015185007",
+      "bin_origen": "A001-10A-05-02",
+      "bin_destino": "10A001004",
+      "cantidad": 48,
+      "unidad": "M",
+      "batch_id": "7xy42l",
+      "timestamp": "2026-12-11T09:48:25"
+    },
+    {
+      "accion": "regularizacion",
+      "lote": "B76213133",
+      "producto": "1000015181011",
+      "bin_origen": "A001-11A-03-01",
+      "bin_destino": "10A001004",
+      "cantidad": 24,
+      "unidad": "M",
+      "batch_id": "7xy42l",
+      "timestamp": "2026-12-11T09:48:25"
+    }
+  ]
+}
