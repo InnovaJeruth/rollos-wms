@@ -1,0 +1,196 @@
+{
+  "schema": "auditoria_v1",
+  "id": "ce971afa-3d85-4ca0-b4f5-343b281bf0dd",
+  "operario": "Manuel",
+  "fecha": "2026-12-07",
+  "hora_inicio": "11:21:09",
+  "hora_fin": "09:48:54",
+  "dispositivo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+  "kpis": {
+    "duracion_seg": 0,
+    "duracion_min": 0,
+    "total_movimientos": 7,
+    "total_discrepancias": 7,
+    "total_huerfanos": 0,
+    "total_ejecutables": 7,
+    "por_accion": {
+      "traslado_individual": 0,
+      "traslado_masivo": 0,
+      "regularizacion": 7
+    },
+    "seg_por_movimiento": 0
+  },
+  "huerfanos": [],
+  "discrepancias": [
+    {
+      "lote": "B11215063",
+      "bin_sap": "A001-10A-05-02",
+      "bin_real": "10A001004",
+      "bin_destino": "10A001004",
+      "accion": "regularizacion",
+      "timestamp": "2026-12-11T09:48:25",
+      "batch_id": "7xy42l"
+    },
+    {
+      "lote": "0000017635",
+      "bin_sap": "CORTE",
+      "bin_real": "10A001004",
+      "bin_destino": "10A001004",
+      "accion": "regularizacion",
+      "timestamp": "2026-12-11T09:48:25",
+      "batch_id": "7xy42l"
+    },
+    {
+      "lote": "6906067",
+      "bin_sap": "A003-11A-05-03",
+      "bin_real": "10A001004",
+      "bin_destino": "10A001004",
+      "accion": "regularizacion",
+      "timestamp": "2026-12-11T09:48:25",
+      "batch_id": "7xy42l"
+    },
+    {
+      "lote": "H11780225",
+      "bin_sap": "A001-10A-05-02",
+      "bin_real": "10A001004",
+      "bin_destino": "10A001004",
+      "accion": "regularizacion",
+      "timestamp": "2026-12-11T09:48:25",
+      "batch_id": "7xy42l"
+    },
+    {
+      "lote": "J001537218",
+      "bin_sap": "A001-10A-02-01",
+      "bin_real": "10A001004",
+      "bin_destino": "10A001004",
+      "accion": "regularizacion",
+      "timestamp": "2026-12-11T09:48:25",
+      "batch_id": "7xy42l"
+    },
+    {
+      "lote": "H202224",
+      "bin_sap": "A001-10A-05-02",
+      "bin_real": "10A001004",
+      "bin_destino": "10A001004",
+      "accion": "regularizacion",
+      "timestamp": "2026-12-11T09:48:25",
+      "batch_id": "7xy42l"
+    },
+    {
+      "lote": "B76213133",
+      "bin_sap": "A001-11A-03-01",
+      "bin_real": "10A001004",
+      "bin_destino": "10A001004",
+      "accion": "regularizacion",
+      "timestamp": "2026-12-11T09:48:25",
+      "batch_id": "7xy42l"
+    }
+  ],
+  "movimientos": [
+    {
+      "lote": "B11215063",
+      "producto": "1000015185009",
+      "descripcion": "TELA PANT CASIMIR CF0014, AZUL",
+      "bin_sap": "A001-10A-05-02",
+      "bin_real": "10A001004",
+      "discrepancia": true,
+      "bin_destino": "10A001004",
+      "cantidad": 49,
+      "unidad": "M",
+      "timestamp": "2026-12-11T09:48:25",
+      "accion": "regularizacion",
+      "huerfano": false,
+      "batch_id": "7xy42l"
+    },
+    {
+      "lote": "0000017635",
+      "producto": "1000015181029",
+      "descripcion": "TELA PANT CASIMIR CL0042, PLATA",
+      "bin_sap": "CORTE",
+      "bin_real": "10A001004",
+      "discrepancia": true,
+      "bin_destino": "10A001004",
+      "cantidad": 34800,
+      "unidad": "M",
+      "timestamp": "2026-12-11T09:48:25",
+      "accion": "regularizacion",
+      "huerfano": false,
+      "batch_id": "7xy42l"
+    },
+    {
+      "lote": "6906067",
+      "producto": "1000015185009",
+      "descripcion": "TELA PANT CASIMIR CF0014, AZUL",
+      "bin_sap": "A003-11A-05-03",
+      "bin_real": "10A001004",
+      "discrepancia": true,
+      "bin_destino": "10A001004",
+      "cantidad": 55,
+      "unidad": "M",
+      "timestamp": "2026-12-11T09:48:25",
+      "accion": "regularizacion",
+      "huerfano": false,
+      "batch_id": "7xy42l"
+    },
+    {
+      "lote": "H11780225",
+      "producto": "1000015185007",
+      "descripcion": "TELA PANT CASIMIR CF0014, NEGRO",
+      "bin_sap": "A001-10A-05-02",
+      "bin_real": "10A001004",
+      "discrepancia": true,
+      "bin_destino": "10A001004",
+      "cantidad": 50,
+      "unidad": "M",
+      "timestamp": "2026-12-11T09:48:25",
+      "accion": "regularizacion",
+      "huerfano": false,
+      "batch_id": "7xy42l"
+    },
+    {
+      "lote": "J001537218",
+      "producto": "1000015181003",
+      "descripcion": "TELA PANT CASIMIR CL0042, PLOMO CLARO",
+      "bin_sap": "A001-10A-02-01",
+      "bin_real": "10A001004",
+      "discrepancia": true,
+      "bin_destino": "10A001004",
+      "cantidad": 40,
+      "unidad": "M",
+      "timestamp": "2026-12-11T09:48:25",
+      "accion": "regularizacion",
+      "huerfano": false,
+      "batch_id": "7xy42l"
+    },
+    {
+      "lote": "H202224",
+      "producto": "1000015185007",
+      "descripcion": "TELA PANT CASIMIR CF0014, NEGRO",
+      "bin_sap": "A001-10A-05-02",
+      "bin_real": "10A001004",
+      "discrepancia": true,
+      "bin_destino": "10A001004",
+      "cantidad": 48,
+      "unidad": "M",
+      "timestamp": "2026-12-11T09:48:25",
+      "accion": "regularizacion",
+      "huerfano": false,
+      "batch_id": "7xy42l"
+    },
+    {
+      "lote": "B76213133",
+      "producto": "1000015181011",
+      "descripcion": "TELA PANT CASIMIR CL0042, NEGRO",
+      "bin_sap": "A001-11A-03-01",
+      "bin_real": "10A001004",
+      "discrepancia": true,
+      "bin_destino": "10A001004",
+      "cantidad": 24,
+      "unidad": "M",
+      "timestamp": "2026-12-11T09:48:25",
+      "accion": "regularizacion",
+      "huerfano": false,
+      "batch_id": "7xy42l"
+    }
+  ]
+}
